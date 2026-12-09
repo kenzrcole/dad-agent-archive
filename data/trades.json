@@ -169,6 +169,19 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
  },
  {
+  "report": "2026-12-09-0058",
+  "first_sent": "2026-12-09",
+  "politician": "Lloyd Doggett",
+  "party": "D",
+  "state": "TX",
+  "office": "U.S. Representative \u00b7 TX-35",
+  "ticker": "PG",
+  "type": "Buy",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-16",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+ },
+ {
   "report": "2026-11-25-2318",
   "first_sent": "2026-11-25",
   "politician": "Kevin Hern",
@@ -206,6 +219,19 @@
   "amount": "$1,001 - $15,000",
   "date": "2026-11-16",
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
+ },
+ {
+  "report": "2026-12-09-0058",
+  "first_sent": "2026-12-09",
+  "politician": "Mike Kelly",
+  "party": "R",
+  "state": "PA",
+  "office": "U.S. Representative \u00b7 PA-16",
+  "ticker": "MCD",
+  "type": "Sell",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-12",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
  },
  {
   "report": "2026-11-20-2158",
