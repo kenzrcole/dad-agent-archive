@@ -1,5 +1,47 @@
 [
  {
+  "id": "2026-12-10-0514",
+  "sent": "2026-12-10T05:14:17",
+  "date": "2026-12-10",
+  "time": "05:14",
+  "trades": 21,
+  "members": [
+   "Daniel Goldman",
+   "David J. Taylor",
+   "Debbie Dingell",
+   "Ed Case",
+   "Harriet Hageman",
+   "Jennifer McClellan",
+   "Kevin Hern",
+   "Lloyd Doggett",
+   "Michael Rulli",
+   "Mike Kelly",
+   "Rafael E Cruz",
+   "Thomas Suozzi"
+  ],
+  "tickers": [
+   "AAPL",
+   "CMI",
+   "COST",
+   "CSCO",
+   "GS",
+   "HD",
+   "KO",
+   "LLY",
+   "LRCX",
+   "LYB",
+   "MCD",
+   "MRVL",
+   "PG",
+   "ROK",
+   "TBLA",
+   "TGT",
+   "UNP",
+   "US-TBILL",
+   "VZ"
+  ]
+ },
+ {
   "id": "2026-12-09-0613",
   "sent": "2026-12-09T06:13:58",
   "date": "2026-12-09",

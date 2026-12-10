@@ -221,6 +221,19 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
  },
  {
+  "report": "2026-12-10-0514",
+  "first_sent": "2026-12-10",
+  "politician": "Daniel Goldman",
+  "party": "D",
+  "state": "NY",
+  "office": "U.S. Representative \u00b7 NY-10",
+  "ticker": "TBLA",
+  "type": "Sell",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-16",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf"
+ },
+ {
   "report": "2026-12-09-0058",
   "first_sent": "2026-12-09",
   "politician": "Mike Kelly",
