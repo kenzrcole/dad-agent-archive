@@ -117,6 +117,45 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
  },
  {
+  "report": "2026-12-16-0707",
+  "first_sent": "2026-12-16",
+  "politician": "Jonathan Jackson",
+  "party": "D",
+  "state": "IL",
+  "office": "U.S. Representative \u00b7 IL-01",
+  "ticker": "WMB",
+  "type": "Sell",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-30",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+ },
+ {
+  "report": "2026-12-16-0707",
+  "first_sent": "2026-12-16",
+  "politician": "Jonathan Jackson",
+  "party": "D",
+  "state": "IL",
+  "office": "U.S. Representative \u00b7 IL-01",
+  "ticker": "ELF",
+  "type": "Buy",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-30",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+ },
+ {
+  "report": "2026-12-16-0707",
+  "first_sent": "2026-12-16",
+  "politician": "Jonathan Jackson",
+  "party": "D",
+  "state": "IL",
+  "office": "U.S. Representative \u00b7 IL-01",
+  "ticker": "C",
+  "type": "Sell",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-30",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+ },
+ {
   "report": "2026-12-11-0718",
   "first_sent": "2026-12-11",
   "politician": "Steve Cohen",
@@ -507,6 +546,19 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
  },
  {
+  "report": "2026-12-16-0707",
+  "first_sent": "2026-12-16",
+  "politician": "Jonathan Jackson",
+  "party": "D",
+  "state": "IL",
+  "office": "U.S. Representative \u00b7 IL-01",
+  "ticker": "PANW",
+  "type": "Buy",
+  "amount": "$15,001 - $50,000",
+  "date": "2026-11-19",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+ },
+ {
   "report": "2026-11-24-2338",
   "first_sent": "2026-11-24",
   "politician": "Jennifer McClellan",
@@ -531,6 +583,45 @@
   "amount": "$50,001 - $100,000",
   "date": "2026-11-17",
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf"
+ },
+ {
+  "report": "2026-12-16-0707",
+  "first_sent": "2026-12-16",
+  "politician": "Jonathan Jackson",
+  "party": "D",
+  "state": "IL",
+  "office": "U.S. Representative \u00b7 IL-01",
+  "ticker": "PANW",
+  "type": "Buy",
+  "amount": "$50,001 - $100,000",
+  "date": "2026-11-17",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+ },
+ {
+  "report": "2026-12-16-0707",
+  "first_sent": "2026-12-16",
+  "politician": "Jonathan Jackson",
+  "party": "D",
+  "state": "IL",
+  "office": "U.S. Representative \u00b7 IL-01",
+  "ticker": "GH",
+  "type": "Sell",
+  "amount": "$15,001 - $50,000",
+  "date": "2026-11-17",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+ },
+ {
+  "report": "2026-12-16-0707",
+  "first_sent": "2026-12-16",
+  "politician": "Jonathan Jackson",
+  "party": "D",
+  "state": "IL",
+  "office": "U.S. Representative \u00b7 IL-01",
+  "ticker": "DDOG",
+  "type": "Sell",
+  "amount": "$15,001 - $50,000",
+  "date": "2026-11-17",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
  },
  {
   "report": "2026-12-15-1142",
