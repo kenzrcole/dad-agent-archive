@@ -26,6 +26,19 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
  },
  {
+  "report": "2026-12-16-0942",
+  "first_sent": "2026-12-16",
+  "politician": "A. Mitchell",
+  "party": "R",
+  "state": "KY",
+  "office": "U.S. Senator \u00b7 KY",
+  "ticker": "WFC",
+  "type": "Buy",
+  "amount": "$15,001 - $50,000",
+  "date": "2026-12-01",
+  "doc_url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
+ },
+ {
   "report": "2026-12-12-0714",
   "first_sent": "2026-12-12",
   "politician": "Thomas H Tuberville",
