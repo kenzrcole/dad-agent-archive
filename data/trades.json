@@ -403,6 +403,19 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf"
  },
  {
+  "report": "2026-12-18-1917",
+  "first_sent": "2026-12-18",
+  "politician": "Scott H. Peters",
+  "party": "D",
+  "state": "CA",
+  "office": "U.S. Representative \u00b7 CA-52",
+  "ticker": "US-TBILL",
+  "type": "Buy",
+  "amount": "$100,001 - $250,000",
+  "date": "2026-11-23",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf"
+ },
+ {
   "report": "2026-12-15-1142",
   "first_sent": "2026-12-15",
   "politician": "Rohit Khanna",
@@ -702,6 +715,19 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf"
  },
  {
+  "report": "2026-12-18-1917",
+  "first_sent": "2026-12-18",
+  "politician": "Mark Messmer",
+  "party": "R",
+  "state": "IN",
+  "office": "U.S. Representative \u00b7 IN-08",
+  "ticker": "SVBT",
+  "type": "Sell",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-20",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf"
+ },
+ {
   "report": "2026-12-11-0718",
   "first_sent": "2026-12-11",
   "politician": "John J McGuire III",
@@ -726,6 +752,32 @@
   "amount": "$1,001 - $15,000",
   "date": "2026-11-20",
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf"
+ },
+ {
+  "report": "2026-12-18-1917",
+  "first_sent": "2026-12-18",
+  "politician": "Grace Meng",
+  "party": "D",
+  "state": "NY",
+  "office": "U.S. Representative \u00b7 NY-06",
+  "ticker": "GOOGL",
+  "type": "Buy",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-20",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
+ },
+ {
+  "report": "2026-12-18-1917",
+  "first_sent": "2026-12-18",
+  "politician": "Grace Meng",
+  "party": "D",
+  "state": "NY",
+  "office": "U.S. Representative \u00b7 NY-06",
+  "ticker": "GOOGL",
+  "type": "Buy",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-20",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf"
  },
  {
   "report": "2026-12-16-2220",
