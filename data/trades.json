@@ -403,6 +403,19 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
  },
  {
+  "report": "2026-12-25-2006",
+  "first_sent": "2026-12-25",
+  "politician": "Dwight Evans",
+  "party": "D",
+  "state": "PA",
+  "office": "U.S. Representative \u00b7 PA-03",
+  "ticker": "NVDA",
+  "type": "Sell",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-12-11",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+ },
+ {
   "report": "2026-12-23-2008",
   "first_sent": "2026-12-23",
   "politician": "Dan Newhouse",
