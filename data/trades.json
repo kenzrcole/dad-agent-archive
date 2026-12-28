@@ -1248,6 +1248,32 @@
   "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
  },
  {
+  "report": "2026-12-28-2359",
+  "first_sent": "2026-12-28",
+  "politician": "Lucy McBath",
+  "party": "D",
+  "state": "GA",
+  "office": "U.S. Representative \u00b7 GA-06",
+  "ticker": "ANT",
+  "type": "Buy",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-30",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+ },
+ {
+  "report": "2026-12-28-2359",
+  "first_sent": "2026-12-28",
+  "politician": "Lucy McBath",
+  "party": "D",
+  "state": "GA",
+  "office": "U.S. Representative \u00b7 GA-06",
+  "ticker": "NVDA",
+  "type": "Sell",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-11-30",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf"
+ },
+ {
   "report": "2026-12-24-2011",
   "first_sent": "2026-12-24",
   "politician": "Lucia Kay McBath",
