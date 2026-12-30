@@ -1,5 +1,18 @@
 [
  {
+  "report": "2026-12-30-2057",
+  "first_sent": "2026-12-30",
+  "politician": "David J. Taylor",
+  "party": "R",
+  "state": "OH",
+  "office": "U.S. Representative \u00b7 OH-02",
+  "ticker": "MPC",
+  "type": "Buy",
+  "amount": "$1,001 - $15,000",
+  "date": "2026-12-21",
+  "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+ },
+ {
   "report": "2026-12-24-2011",
   "first_sent": "2026-12-24",
   "politician": "Kevin Hern",
